@@ -9,7 +9,7 @@
 [![Routing](https://img.shields.io/badge/Routing-Static%20Routing-2E7D32?style=for-the-badge)]()
 [![Services](https://img.shields.io/badge/Services-DHCP%20%7C%20DNS%20%7C%20HTTP-6A1B9A?style=for-the-badge)]()
 
-*Nhóm 13 · Khoa Công nghệ Thông tin, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM (FIT@HCMUS) · HK1 (2026–2027) · GVHD: ThS. Chung Thùy Linh*
+*Đồ án môn học **Mạng máy tính (25C04)** · Khoa Công nghệ Thông tin, ĐH Khoa học Tự nhiên, ĐHQG-HCM<br>Học kỳ 1, Năm học 2026–2027 · GVHD: **ThS. Chung Thùy Linh***
 
 </div>
 
@@ -24,7 +24,7 @@ Bài đồ án thiết kế sơ đồ mạng trên **Cisco Packet Tracer**, chia
 | Thành viên | MSSV | Phần phụ trách | Đóng góp |
 | :--- | :---: | :--- | :---: |
 | Nguyễn Đoàn Công Hiếu | `25127330` | Phần 1: Tính VLSM, dựng sơ đồ `Config/Lab.pkt` (gắn `NM-1FE-TX`), tổng hợp báo cáo | 33.33% |
-| Đỗ Nhật Minh | `21127355` | Phần 2: Cấu hình IP, Static Routing, DHCP Relay/Pools, DNS, Web, xuất `R1.txt`–`R3.txt`, câu hỏi Phần 2 | 33.34% |
+| Đỗ Nhật Minh | `21127355` | Phần 2: Cấu hình IP, Static Routing, DHCP Relay/Pools, DNS, Web, xuất `Config/R1.txt`–`R3.txt`, câu hỏi Phần 2 | 33.34% |
 | Nguyễn Anh Quang Tiến | `25127518` | Phần 3: Chạy Simulation ARP/ICMP 3 kịch bản, bảng Hop IP/MAC/TTL, câu hỏi & kết luận Phần 3 | 33.33% |
 
 ## 🗺️ Quy hoạch địa chỉ VLSM (`192.168.13.0/24`)
@@ -45,8 +45,9 @@ Tổng chữ số cuối MSSV: `0 + 8 + 5 = 13` → khối `192.168.13.0/24`.
 
 ```text
 ├── Config/
-│   └── Lab.pkt          # Sơ đồ mạng hoàn chỉnh trên Cisco Packet Tracer (8.2+)
-├── R1.txt               # Cấu hình Router R1 (đã gắn module NM-1FE-TX)
-├── R2.txt               # Cấu hình Router R2 (đã gắn module NM-1FE-TX)
-├── R3.txt               # Cấu hình Router R3 (đã gắn module NM-1FE-TX)
-└── README.md
+│   ├── Lab.pkt          # Sơ đồ mạng hoàn chỉnh trên Cisco Packet Tracer (8.2+)
+│   ├── R1.txt           # Cấu hình Router R1 (đã gắn module NM-1FE-TX)
+│   ├── R2.txt           # Cấu hình Router R2 (đã gắn module NM-1FE-TX)
+│   └── R3.txt           # Cấu hình Router R3 (đã gắn module NM-1FE-TX)
+├── README.md
+└── Report.pdf           # Báo cáo chi tiết Đồ án 3
