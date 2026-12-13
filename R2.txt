@@ -1,0 +1,93 @@
+R2#show running-config
+Building configuration...
+
+Current configuration : 1031 bytes
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R2
+!
+!
+!
+!
+!
+!
+!
+!
+no ip cef
+no ipv6 cef
+!
+!
+!
+!
+license udi pid CISCO2811/K9 sn FTX10170MS6-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/0
+ description Link_to_R1
+ ip address 192.168.13.250 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/1
+ description Link_to_R3
+ ip address 192.168.13.253 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface FastEthernet1/0
+ description Server_LAN
+ ip address 192.168.13.241 255.255.255.248
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+ip classless
+ip route 192.168.13.0 255.255.255.128 192.168.13.249 
+ip route 192.168.13.192 255.255.255.224 192.168.13.249 
+ip route 192.168.13.128 255.255.255.192 192.168.13.254 
+ip route 192.168.13.224 255.255.255.240 192.168.13.254 
+!
+ip flow-export version 9
+!
+!
+!
+!
+!
+!
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ login
+!
+!
+!
+end
+
